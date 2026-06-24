@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: palevioletred;
+    height: 100dvh;
+}
+.conteiner{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: pink;
+    width: 300px;
+    height: 300px; 
+    border-radius: 15px;
+   
+}
+.caixas{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+ul{
+    list-style: none;
+    font-size: 20px;
+}
+input{
+    width: 200px;
+    height: 20px;
+}

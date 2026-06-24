@@ -1,0 +1,9 @@
+:root{
+    --body-bg: blue;
+}
+body{
+    background-color: var(--body-bg);
+}
+.tema{
+    --body-bg: red;
+}
